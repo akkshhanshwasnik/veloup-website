@@ -20,7 +20,7 @@
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
   <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -40,26 +40,51 @@
   </div>
   
   <main id="main-content">
-    <section class="page-hero on-dark"><div class="container">
-      <h1>Ready to Automate Your Business?</h1>
-      <p class="lead">Book a free 15-minute call. We'll show you how VeloUp can help your Pune business.</p>
+    <section class="ct-hero"><div class="container">
+      <p class="hand">Chai pe baat karein? &mdash;</p>
+      <h1 class="display">Tell us about your <span class="v">missed enquiries.</span></h1>
+      <p class="lead">Pick whichever is easiest for you. Every message is read and answered by a real person on our Pune team, not a sales script.</p>
     </div></section>
+
+    <section class="ct-ways-wrap" aria-labelledby="ways-title"><div class="container">
+      <h2 class="visually-hidden" id="ways-title">Three ways to reach us</h2>
+      <ol class="ct-ways">
+        <li class="ct-way ct-way--fast">
+          <span class="ct-n" aria-hidden="true">1</span>
+          <span class="ct-tag">Fastest</span>
+          <h3>WhatsApp us</h3>
+          <p>Message us like you would message a friend. Type, or send a voice note if that is easier.</p>
+          <p class="ct-detail"><span data-number>+91 86696 14407</span></p>
+          <a class="btn btn-primary" href="contact.html" data-whatsapp>Chat on WhatsApp</a>
+        </li>
+        <li class="ct-way">
+          <span class="ct-n" aria-hidden="true">2</span>
+          <h3>Book a 15-minute call</h3>
+          <p>Pick a time that suits you. It is free and needs no preparation. We look at where your enquiries get missed.</p>
+          <a class="btn btn-primary btn-lg" href="contact.html" data-book>Book a free call</a>
+        </li>
+        <li class="ct-way">
+          <span class="ct-n" aria-hidden="true">3</span>
+          <h3>Write to us</h3>
+          <p>Prefer writing? Use the form below, or email <span data-email>hello@veloup.in</span>.</p>
+          <a class="btn btn-secondary" href="#contact-form">Go to the form</a>
+        </li>
+      </ol>
+    </div></section>
+
     <section class="bg-white"><div class="container contact-grid">
-      <div>
-        <h2>What Happens Next</h2>
-        <ol class="numbered">
-          <li><strong>Book your call:</strong> Click the button below and choose a time</li>
-          <li><strong>Prepare your questions:</strong> Think about your business needs</li>
-          <li><strong>Get personalized advice:</strong> We'll show you exactly how we can help</li>
-          <li><strong>Start small if you want:</strong> Begin with 14 days of lead handling</li>
-        </ol>
-        <p><a class="btn btn-primary btn-lg" href="contact.html" data-book>Book a free 15-minute call</a></p>
-        <h2>Or Contact Us Directly</h2>
-        <ul class="contact-list">
-          <li><strong>WhatsApp:</strong> <span data-number>+91 86696 14407</span></li>
-          <li><strong>Email:</strong> <span data-email>hello@veloup.in</span></li>
-        </ul>
-        <p><a class="btn btn-secondary" href="contact.html" data-whatsapp>Chat on WhatsApp</a></p>
+      <div class="ct-help">
+        <h2>Not sure what to write?</h2>
+        <p>Tell us these three things and we will take it from there.</p>
+        <div class="note note-2 ct-note">
+          <span class="note-q">Helpful to know</span>
+          <ul>
+            <li>What your business does, and where in Pune</li>
+            <li>Where enquiries come in: calls, WhatsApp, Instagram</li>
+            <li>When you usually miss them</li>
+          </ul>
+          <span class="note-a">That's it!</span>
+        </div>
       </div>
       <div class="form-card">
         <h2>Send us a message</h2>
@@ -75,6 +100,7 @@
         </form>
       </div>
     </div></section>
+
     <section class="bg-tint"><div class="container">
       <h2>Our Commitment to You</h2>
       <div class="info-grid">
@@ -106,6 +132,6 @@
   <script src="js/config.js?v=3"></script>
   <script src="js/layout.js?v=3"></script>
   <script src="js/form.js"></script>
-  <script src="js/motion.js"></script>
+  <script src="js/motion.js?v=2"></script>
 </body>
 </html>

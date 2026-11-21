@@ -1181,3 +1181,39 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.03em; }
   .ind-card, .founder-card { rotate: none; }
 }
 .mode-still .marquee-track { animation: none; }
+
+/* ===================== Contact page, Warm Loop (Nov 2026) ===================== */
+.ct-hero { padding-block: var(--space-8) var(--space-6); }
+.ct-hero .hand { display: inline-block; transform: rotate(-3deg); font-size: 1.75rem; }
+.ct-hero .display { max-width: 13ch; margin-block: var(--space-3) var(--space-5); }
+.ct-hero .v { color: var(--violet); }
+.ct-hero .lead { max-width: 36rem; }
+.ct-ways-wrap { padding-top: var(--space-5); }
+.ct-ways { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-7); }
+.ct-way {
+  position: relative; display: flex; flex-direction: column; gap: var(--space-3);
+  padding: var(--space-6) var(--space-5) var(--space-5);
+  background: var(--paper); border: 1.5px solid var(--midnight); border-radius: var(--radius-ink);
+}
+.ct-way h3 { margin: 0; }
+.ct-way p { margin: 0; }
+.ct-way .btn { margin-top: auto; align-self: flex-start; }
+.ct-way--fast { background: var(--lav-soft); }
+.ct-n {
+  position: absolute; top: -20px; left: var(--space-5); width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--paper); border: 2px solid var(--midnight);
+  font: 800 1.125rem var(--font-heading);
+}
+.ct-tag {
+  position: absolute; top: -14px; right: var(--space-5); padding: 2px 14px; border-radius: var(--radius-pill);
+  background: var(--cyan); color: var(--midnight); font-weight: 500; font-size: var(--fs-small); transform: rotate(3deg);
+}
+.ct-detail { font-weight: 500; font-size: var(--fs-lead); }
+.ct-help h2 { margin-bottom: var(--space-3); }
+.ct-note { width: 100%; max-width: 340px; margin-top: var(--space-6); padding: 22px 22px 16px; font-size: 1rem; }
+.ct-note ul { margin: 6px 0 0; padding-left: 1.2rem; list-style: disc; }
+.ct-note li { margin: 0 0 4px; padding-left: 0; text-indent: 0; }
+@media (min-width: 1024px) {
+  .ct-ways { grid-template-columns: 1.15fr 1fr 1fr; gap: var(--space-5); }
+  .ct-note { position: relative; left: auto; right: auto; top: auto; width: 100%; margin-left: var(--space-5); }
+}
