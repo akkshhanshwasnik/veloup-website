@@ -41,7 +41,7 @@ if customers call or message you, it helps —
 
 - Healthcare
 ### Clinics & hospitals
-Books appointments, answers timing and fee questions, and sends reminders so fewer patients miss visits.
+Books appointments, answers timing and fee questions, and sends reminders so fewer patients miss visits. WhatsApp automation for clinics
 
 - Diagnostics
 ### Pathology labs
@@ -49,15 +49,15 @@ Books home sample collection, explains test preparation and sends a message when
 
 - Property
 ### Real estate
-Replies to property enquiries at any hour, notes budget and area, and books site visits.
+Replies to property enquiries at any hour, notes budget and area, and books site visits. WhatsApp automation for real estate
 
 - Food
 ### Restaurants & cafés
-Takes table bookings, answers menu and timing questions, and handles party enquiries.
+Takes table bookings, answers menu and timing questions, and handles party enquiries. WhatsApp table booking for restaurants
 
 - Education
 ### Coaching & institutes
-Shares batch timings and fees, books demo classes and follows up with parents.
+Shares batch timings and fees, books demo classes and follows up with parents. WhatsApp automation for coaching classes
 
 - Services
 ### Marketing agencies
@@ -283,6 +283,350 @@ Book a free 15-minute call. Custom quote after the call.
 
 ---
 
+Page: WhatsApp Automation for Clinics: Book More Patients | VeloUp
+URL: https://veloup.in/whatsapp-automation-for-clinics.html
+
+# WhatsApp Automation for Clinics and Hospitals
+Patients call when reception is busy or the clinic is closed. An AI assistant replies on WhatsApp in seconds, books the appointment and reminds the patient before the visit.
+
+## Why clinics lose appointments
+Most calls arrive when reception is with a patient, at lunch, or after closing time. A patient who can't get through usually calls the next clinic on the list. Others book, then forget, and the slot goes empty.
+
+The assistant takes the routine work off your front desk. It replies to missed calls on WhatsApp, answers timing and fee questions, offers the doctor's free slots and confirms the booking in the chat. Before the visit it sends a reminder, and the patient can confirm or reschedule with one reply.
+
+It's built on our WhatsApp and missed-call follow-up service, set up for how your business works.
+
+- Replies to missed calls on WhatsApp within seconds
+- Answers clinic timing and consultation fee questions
+- Books appointments from the doctor's free slots
+- Sends a reminder with an option to confirm or reschedule
+- Hands medical questions to your doctor or reception
+- Puts every booking in one simple sheet for your team
+## What an after-hours call looks like
+A patient calls at 8:40 pm. The clinic is closed. Instead of a lost appointment:
+
+- The assistant messages the caller on WhatsApp within seconds.
+- It asks what they need and offers the doctor's free slots for the next morning.
+- The patient picks 10:30 am. The booking is confirmed in the chat.
+- The next morning a reminder goes out: reply 1 to confirm or 2 to reschedule.
+Want to try a full conversation yourself? Open our salon booking demo.
+
+## Running a pathology lab?
+The same assistant books home sample collection, explains test preparation (for example, a fasting test first thing in the morning) and sends a WhatsApp message when the report is ready. See a full lab conversation on How it works.
+
+## What it won't do
+It doesn't give medical advice. Questions about symptoms, reports or treatment are passed to your doctor or reception, and the patient is told someone will reply. You approve every message before it goes live.
+
+## How we set it up
+No tech skills needed. We do the setup; you keep running your business.
+
+### Free 15-minute call
+You tell us where enquiries come from and where they slip through. We suggest the one channel to start with.
+
+### We build your assistant
+We write the replies with you, in your tone and language, connect your WhatsApp Business number and test everything before it goes live.
+
+### 14 days live, then you decide
+After 14 days we review the enquiries handled and bookings made together. Continue, change or stop.
+
+Read the full process on How it works.
+
+## Questions owners ask
+Q: Will the assistant give medical advice?
+
+No. It handles bookings, timings, fees and reminders. Anything medical is handed to your doctor or reception, and the patient is told someone will reply.
+
+Q: Can patients reschedule on WhatsApp?
+
+Yes. The reminder before the visit lets the patient confirm or ask for another time, so your reception doesn't have to chase them by phone.
+
+Q: What happens to patient details?
+
+Your patients' details stay with your clinic. We don't store or use your data for other purposes.
+
+Q: Do I need technical knowledge?
+
+No. You share your common questions, timings and free slots. We connect your WhatsApp Business number, set everything up and test it before it goes live.
+
+Q: How much does it cost?
+
+We don't show prices on the website. You get a custom quote after a free 15-minute call. We offer small paid pilots that are credited toward future services if you continue with us.
+
+Q: What if I don't want to continue after 14 days?
+
+You can stop. After 14 days we review together what happened, and you decide to continue, change or stop.
+
+More answers on our FAQ page.
+
+## Other businesses we help
+- WhatsApp automation for real estate brokers
+- WhatsApp automation for restaurants and cafés
+- WhatsApp automation for coaching classes
+- AI automation for Pune businesses
+- All our services
+## Stop losing enquiries this month
+Book a free 15-minute call. Custom quote after the call.
+
+---
+
+Page: WhatsApp Automation for Real Estate Brokers | VeloUp
+URL: https://veloup.in/whatsapp-automation-for-real-estate.html
+
+# WhatsApp Automation for Real Estate Brokers and Agencies
+Property enquiries come in at all hours, often while you are out showing a flat. An AI assistant replies on WhatsApp in seconds, notes the buyer's budget and area, and books the site visit.
+
+## The first broker to reply usually gets the visit
+Buyers enquire with several brokers at once. Whoever replies first, with the right questions, usually gets the site visit. But you can't answer the phone while driving a client to a project or sitting in a registration.
+
+The assistant answers for you. It replies to missed calls and WhatsApp messages within seconds, asks what the buyer is looking for, notes size, budget and preferred area, and books a site visit at a time that suits them. If the buyer goes quiet, it follows up. Your team starts each conversation already knowing what the buyer wants.
+
+It's built on our WhatsApp and missed-call follow-up service, set up for how your business works.
+
+- Replies to property enquiries within seconds, day or night
+- Asks size, budget and preferred area before your team spends time
+- Books site visits and sends a reminder before the visit
+- Follows up buyers who stop replying
+- Hands serious negotiations to you
+- Keeps every enquiry in one sheet with what the buyer wants
+## What a missed call looks like
+A buyer calls at 9:14 pm about a listing in Wakad. You are with another client. Instead of a lost lead:
+
+- The assistant messages the caller on WhatsApp within seconds.
+- It asks whether they want a 2 BHK or 3 BHK and notes their budget.
+- It offers a site-visit time and books Saturday at 11 am.
+- Before the visit, a reminder goes out with the address and an option to reschedule.
+Want to try a full conversation yourself? Open our salon booking demo.
+
+## Builders and developers too
+If you sell your own projects, the same assistant can answer common questions about a project (location, configurations, possession timeline) from the details you give us, and book visits to the site office.
+
+## What it won't do
+It only uses the details you give it. It won't promise a price, a discount or availability it hasn't been told about; those questions go straight to you. You approve every message before it goes live.
+
+## How we set it up
+No tech skills needed. We do the setup; you keep running your business.
+
+### Free 15-minute call
+You tell us where enquiries come from and where they slip through. We suggest the one channel to start with.
+
+### We build your assistant
+We write the replies with you, in your tone and language, connect your WhatsApp Business number and test everything before it goes live.
+
+### 14 days live, then you decide
+After 14 days we review the enquiries handled and bookings made together. Continue, change or stop.
+
+Read the full process on How it works.
+
+## Questions owners ask
+Q: Can it reply at night and on weekends?
+
+Yes. It replies to WhatsApp messages and missed calls day or night, and books visits into the times you make available.
+
+Q: Will it quote prices or negotiate?
+
+No. It shares only what you have approved and passes price questions and negotiations to you, with the buyer's budget and needs already noted.
+
+Q: Can it follow up buyers who go quiet?
+
+Yes. If a buyer stops replying, it sends a polite follow-up so the enquiry doesn't go cold.
+
+Q: Do I need technical knowledge?
+
+No. You share your common questions, timings and free slots. We connect your WhatsApp Business number, set everything up and test it before it goes live.
+
+Q: How much does it cost?
+
+We don't show prices on the website. You get a custom quote after a free 15-minute call. We offer small paid pilots that are credited toward future services if you continue with us.
+
+Q: What if I don't want to continue after 14 days?
+
+You can stop. After 14 days we review together what happened, and you decide to continue, change or stop.
+
+More answers on our FAQ page.
+
+## Other businesses we help
+- WhatsApp automation for clinics and hospitals
+- WhatsApp automation for restaurants and cafés
+- WhatsApp automation for coaching classes
+- AI automation for Pune businesses
+- All our services
+## Stop losing enquiries this month
+Book a free 15-minute call. Custom quote after the call.
+
+---
+
+Page: WhatsApp Table Booking for Restaurants & Cafés | VeloUp
+URL: https://veloup.in/whatsapp-automation-for-restaurants.html
+
+# WhatsApp Table Booking for Restaurants and Cafés
+Booking calls come in exactly when your staff are busiest. An AI assistant takes table bookings on WhatsApp, answers menu and timing questions, and handles party enquiries.
+
+## The phone rings hardest during the rush
+Friday night, every table full, and the phone keeps ringing. Nobody can stop to answer it, so the people calling to book for Saturday try somewhere else. Group and party enquiries are worse: they need several messages back and forth that nobody has time for.
+
+The assistant answers for you on WhatsApp. It asks for the date, time and number of guests, books the table, and notes any occasion so your team can prepare. It answers the usual questions about timings, menu and parking, and passes bigger party enquiries to your manager with the details already collected.
+
+It's built on our WhatsApp and missed-call follow-up service, set up for how your business works.
+
+- Takes table bookings on WhatsApp, day or night
+- Asks date, time, number of guests and any occasion
+- Answers menu, timing and location questions
+- Collects party and group enquiry details for your manager
+- Sends a reminder before the booking
+- Keeps every booking in one sheet for the floor team
+## What a booking looks like
+A customer messages at 7:05 pm, in the middle of service, asking for a table for six:
+
+- The assistant replies at once and offers the free times for Saturday.
+- It asks whether there is an occasion and learns it's a birthday.
+- The table is booked and your team is told about the birthday.
+- On the day, a reminder goes out with an option to change the booking.
+Want to try a full conversation yourself? Open our salon booking demo.
+
+## Parties and large groups
+For birthdays, office dinners and private events, the assistant collects the date, number of guests, budget and any special requests, then hands the enquiry to your manager to confirm. Nobody has to start the conversation from scratch.
+
+## What it won't do
+It books only into the times you make available and shares only the menu details and policies you give us. Anything else, such as custom menus or complaints, goes to your team. You approve every message before it goes live.
+
+## How we set it up
+No tech skills needed. We do the setup; you keep running your business.
+
+### Free 15-minute call
+You tell us where enquiries come from and where they slip through. We suggest the one channel to start with.
+
+### We build your assistant
+We write the replies with you, in your tone and language, connect your WhatsApp Business number and test everything before it goes live.
+
+### 14 days live, then you decide
+After 14 days we review the enquiries handled and bookings made together. Continue, change or stop.
+
+Read the full process on How it works.
+
+## Questions owners ask
+Q: Can it share our menu and timings?
+
+Yes. It answers menu, timing and location questions from the details you give us, and you approve the wording first.
+
+Q: What about large parties and events?
+
+It collects the date, guest count and requirements, then passes the enquiry to your manager to confirm, so you only step in when it matters.
+
+Q: Does it work during peak hours?
+
+Yes. It replies in seconds however busy the floor is, which is exactly when calls usually go unanswered.
+
+Q: Do I need technical knowledge?
+
+No. You share your common questions, timings and free slots. We connect your WhatsApp Business number, set everything up and test it before it goes live.
+
+Q: How much does it cost?
+
+We don't show prices on the website. You get a custom quote after a free 15-minute call. We offer small paid pilots that are credited toward future services if you continue with us.
+
+Q: What if I don't want to continue after 14 days?
+
+You can stop. After 14 days we review together what happened, and you decide to continue, change or stop.
+
+More answers on our FAQ page.
+
+## Other businesses we help
+- WhatsApp automation for clinics and hospitals
+- WhatsApp automation for real estate brokers
+- WhatsApp automation for coaching classes
+- AI automation for Pune businesses
+- All our services
+## Stop losing enquiries this month
+Book a free 15-minute call. Custom quote after the call.
+
+---
+
+Page: WhatsApp Automation for Coaching Classes | VeloUp
+URL: https://veloup.in/whatsapp-automation-for-coaching-classes.html
+
+# WhatsApp Automation for Coaching Classes and Institutes
+Students and parents ask about batches and fees late at night, while your team is teaching during the day. An AI assistant shares batch timings and fees, books demo classes and follows up the same day.
+
+## Admissions go to whoever answers first
+During admission season, parents compare several institutes at once. The questions are the same every time: which batches, what timings, how much, can my child attend a demo? They usually arrive at 11 pm, or while every teacher is in a class.
+
+The assistant answers straight away. It shares batch timings and fees, offers a free demo class and books it, then sends the address and a reminder on the day. If a parent goes quiet after the demo, it follows up, so no admission enquiry is left waiting until someone is free.
+
+It's built on our WhatsApp and missed-call follow-up service, set up for how your business works.
+
+- Answers batch, timing and fee questions instantly
+- Books demo classes and sends a reminder on the day
+- Follows up with parents after the demo
+- Works late at night, when most enquiries arrive
+- Hands detailed counselling questions to your team
+- Keeps every admission enquiry in one sheet
+## What a late-night enquiry looks like
+A parent messages at 11:40 pm asking about JEE batches. Your office is closed:
+
+- The assistant replies at once with the morning and evening batch timings.
+- It offers a free demo class.
+- The parent picks Monday evening. The demo is booked.
+- On Monday morning the parent gets the address and a reminder.
+Want to try a full conversation yourself? Open our salon booking demo.
+
+## Talking to parents and students
+Many enquiries come from parents, some from students themselves. The assistant answers both in plain language, and follows up with the parent after a demo class so the admission decision doesn't drift.
+
+## What it won't do
+It shares only the batches, fees and policies you give us. Questions about a child's level, scholarships or special cases go to your counsellor. You approve every message before it goes live.
+
+## How we set it up
+No tech skills needed. We do the setup; you keep running your business.
+
+### Free 15-minute call
+You tell us where enquiries come from and where they slip through. We suggest the one channel to start with.
+
+### We build your assistant
+We write the replies with you, in your tone and language, connect your WhatsApp Business number and test everything before it goes live.
+
+### 14 days live, then you decide
+After 14 days we review the enquiries handled and bookings made together. Continue, change or stop.
+
+Read the full process on How it works.
+
+## Questions owners ask
+Q: Can it talk to parents as well as students?
+
+Yes. It answers whoever messages, and follows up with parents after a demo class.
+
+Q: Can it share our fee details?
+
+Yes, it shares the fees and batch details you give us. Anything that needs judgement, like scholarships, goes to your team.
+
+Q: Does it follow up after the demo class?
+
+Yes. It checks in after the demo so interested families don't go quiet while comparing institutes.
+
+Q: Do I need technical knowledge?
+
+No. You share your common questions, timings and free slots. We connect your WhatsApp Business number, set everything up and test it before it goes live.
+
+Q: How much does it cost?
+
+We don't show prices on the website. You get a custom quote after a free 15-minute call. We offer small paid pilots that are credited toward future services if you continue with us.
+
+Q: What if I don't want to continue after 14 days?
+
+You can stop. After 14 days we review together what happened, and you decide to continue, change or stop.
+
+More answers on our FAQ page.
+
+## Other businesses we help
+- WhatsApp automation for clinics and hospitals
+- WhatsApp automation for real estate brokers
+- WhatsApp automation for restaurants and cafés
+- AI automation for Pune businesses
+- All our services
+## Stop losing enquiries this month
+Book a free 15-minute call. Custom quote after the call.
+
+---
+
 Page: How Our AI Automation Works: Start in 14 Days | VeloUp
 URL: https://veloup.in/how-it-works.html
 
@@ -412,16 +756,16 @@ See all services
 
 ## Who we help in Pune
 ### Real-estate brokers and agencies
-Reply to every property enquiry, book site visits and send reminders.
+Reply to every property enquiry, book site visits and send reminders. How it works for real estate
 
 ### Clinics
-Reply to appointment enquiries and send reminders.
+Reply to appointment enquiries and send reminders. How it works for clinics
 
 ### Coaching institutes
-Follow up every admission enquiry the same day.
+Follow up every admission enquiry the same day. How it works for coaching classes
 
 ### Restaurants
-Answer booking enquiries and follow up on them.
+Answer booking enquiries and follow up on them. How it works for restaurants
 
 ## Where we work
 We are based in Pune and work with businesses across the city and nearby areas. Remote setup is possible too.
