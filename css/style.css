@@ -1217,3 +1217,9 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.03em; }
   .ct-ways { grid-template-columns: 1.15fr 1fr 1fr; gap: var(--space-5); }
   .ct-note { position: relative; left: auto; right: auto; top: auto; width: 100%; margin-left: var(--space-5); }
 }
+
+/* Breadcrumb trail at the top of inner pages */
+.breadcrumb { font-size: var(--fs-small); margin-bottom: var(--space-3); }
+.breadcrumb ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4em; margin: 0; padding: 0; }
+.breadcrumb li + li::before { content: "\203A"; margin-right: 0.4em; opacity: 0.6; }
+.breadcrumb [aria-current="page"] { opacity: 0.8; }
