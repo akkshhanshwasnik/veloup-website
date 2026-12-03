@@ -1288,3 +1288,5 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.03em; }
   .agent-launcher:hover { transform: none; }
 }
 .mode-still .agent-panel.is-open { animation: none; }
+.agent-note a, .agent-lead-notice a { color: var(--violet); }
+.agent-lead-notice { margin: 0; font-size: 12px; line-height: 1.45; color: var(--text-muted); max-width: none; }

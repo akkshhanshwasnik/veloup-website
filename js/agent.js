@@ -42,7 +42,7 @@
     '<form class="agent-form" autocomplete="off"><label class="visually-hidden" for="agent-input">Your message</label>' +
     '<input id="agent-input" maxlength="800" placeholder="Type your question…" enterkeyhint="send">' +
     '<button type="submit" aria-label="Send">&#10148;</button></form>' +
-    '<p class="agent-note">Please don\'t share personal details here; messages are answered by an AI provider. Use the contact form for that.</p>';
+    '<p class="agent-note">Answers come from a free AI model whose provider, outside India, may keep and learn from what you type. Please don\'t share personal details here. For adults (18+). <a href="privacy.html">Privacy policy</a></p>';
   document.body.appendChild(launcher);
   document.body.appendChild(panel);
 
@@ -128,6 +128,8 @@
       '<label>Business (optional)<input name="business" maxlength="150" autocomplete="organization"></label>' +
       '<label>Phone / WhatsApp or email<input name="contact" required maxlength="200" autocomplete="tel"></label>' +
       '<input name="website" class="agent-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+      // notice at the point of collection (DPDP Act s.5): what we take, why, and where the rights are explained
+      '<p class="agent-lead-notice">We\'ll save these details and your questions from this chat in our lead list, only to contact you about your enquiry. They don\'t go to the AI. You can ask us to delete them any time: see our <a href="privacy.html">privacy policy</a>.</p>' +
       '<button type="submit" class="agent-btn">Send</button><p class="agent-lead-status" role="status"></p>';
     f.addEventListener('submit', function (e) {
       e.preventDefault();
