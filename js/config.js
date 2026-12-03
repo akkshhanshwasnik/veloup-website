@@ -6,7 +6,8 @@ const config = {
   whatsappNumber: "+918669614407",
   businessEmail: "hello@veloup.in",
   formEndpoint: "https://script.google.com/macros/s/AKfycbw_HxVZKCYG4_Zw4Onki76Z2wX4cc9FS4ikncjAgVoJWga5zan2K77pKEzvCX3Feyzz/exec",
-  whatsappMessage: "Hi, I'd like to know more about VeloUp"
+  whatsappMessage: "Hi, I'd like to know more about VeloUp",
+  agentApi: "https://boards.veloup.in/api"
 };
 
 // Export for use in other files
